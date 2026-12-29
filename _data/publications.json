@@ -118,5 +118,25 @@
     "links": {
       "paper": "https://doi.org/10.1016/j.commatsci.2018.11.012"
     }
+  },
+  {
+    "title": "Iodine nanoparticle-enhancing electrical and thermal transport for carbon nanotube fibers",
+    "image": "images/publications/Iodine_Appl.png",
+    "authors": ["Lin Qiu", "Hanying Zou", "Ning Zhu", "Yanhui Feng", "Xiaoliang Zhang", "Xinxin Zhang"],
+    "venue": "Applied Thermal Engineering",
+    "year": "",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.applthermaleng.2018.06.049"
+    }
+  },
+  {
+    "title": "Enhancing the interfacial interaction of carbon nanotubes fibers by Au nanoparticles with improved performance of the electrical and thermal conductivity",
+    "image": "images/publications/Enhance_Carbon.png",
+    "authors": ["Lin Qiu", "Hanying Zou", "Xiaotian Wang", "Yanhui Feng", "Xinxin Zhang", "Jingna Zhao", "Xiaohua Zhang", "Qingwen Li"],
+    "venue": "Carbon",
+    "year": "",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.carbon.2018.09.073"
+    }
   }
 ]
