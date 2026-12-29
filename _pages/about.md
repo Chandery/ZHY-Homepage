@@ -27,7 +27,10 @@ If you are interested in our projects on heat transfer mechanisms in materials, 
 
 ## 🔥 News
 {: #news .section}
+- **2026.11**: Awarded the First Class Prize of the Science and Technology Progress Award, China Federation of Commerce, for “Key Technologies and Applications of Harmonic Thermophysical Property Measurement for Multidimensional Materials.”
+- **2026.11**: Qinling Shi wins the Special Scholarship.
 - **2026.11**: One paper accepted by Composites Science and Technology
+- **2026.08**: Awarded the Second Class Prize of the Natural Science Award, Chinese Society of Engineering Thermophysics, for “Thermal Transport at the Micro/Nanoscale and Thermophysical Mechanisms of Nanoconfined Phase Transitions.”
 - **2026.06**: Patent application filed for CNT quasi-3D reconstruction
 - **2026.04**: Patent application filed for CNT image segmentation
 - **2026.03**: One paper accepted by International Journal of Heat and Mass Transfer
