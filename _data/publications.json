@@ -138,5 +138,45 @@
     "links": {
       "paper": "https://doi.org/10.1016/j.carbon.2018.09.073"
     }
+  },
+   {
+    "title": "Inhomogeneity in pore size appreciably lowering thermal conductivity for porous thermal insulators",
+    "image": "images/publications/Inhomo_ATE.png",
+    "authors": ["Lin Qiu", "Hanying Zou", "Dawei Tang", "Dongsheng Wen", "Yanhui Feng", "Xinxin Zhang"],
+    "venue": "Applied Thermal Engineering",
+    "year": "",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.applthermaleng.2017.11.066"
+    }
+  },
+  {
+    "title": "Advances in thermal transport properties at nanoscale in China",
+    "image": "images/publications/Advances_IJHMT.png",
+    "authors": ["Lin Qiu", "Ning Zhu", "Hanying Zou", "Yanhui Feng", "Xinxin Zhang", "Dawei Tang"],
+    "venue": "International Journal of Heat and Mass Transfer",
+    "year": "",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.ijheatmasstransfer.2018.04.087"
+    }
+  },
+  {
+    "title": "Segmentation of Cerebrovascular Anatomy from TOF-MRA Using Length-Strained Enhancement and Random Walker",
+    "image": "images/publications/Segmentation.png",
+    "authors": ["Ruoxiu Xiao", "Cheng Chen", "Hanying Zou", "Ying Luo", "Jiayu Wang", "Muxi Zha", "Ming-An Yu"],
+    "venue": "BioMed Research International",
+    "year": "",
+    "links": {
+      "paper": "https://doi.org/10.1155/2020/9347215"
+    }
+  },
+  {
+    "title": "Review on nanoporous composite phase change materials: Fabrication, characterization, enhancement and molecular simulation",
+    "image": "images/publications/Review_RSER.png",
+    "authors": ["Daili Feng", "Yanhui Feng", "Lin Qiu", "Pei Li", "Yuyang Zang", "Hanying Zou", "Zepei Yu", "Xinxin Zhang"],
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "year": "",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.rser.2019.04.041"
+    }
   }
 ]
